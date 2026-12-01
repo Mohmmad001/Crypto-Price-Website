@@ -4,3 +4,29 @@
   overflow: auto;
   margin: 15px;
 }
+
+
+
+
+
+
+.crypto-section {
+  width: min(70%, 1200px);
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  .crypto-section {
+    width: min(92%, 760px);
+  }
+}
+
+@media (max-width: 500px) {
+  .crypto-section {
+    width: 100%;
+    margin: 12px 0;
+    padding: 0 12px;
+    overflow: visible;
+  }
+}
